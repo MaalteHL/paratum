@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build Process Widget</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ============ BUILD PROCESS WIDGET (STICKY FOLLOW) ============ -->
+    <div id="steps-widget" class="steps-wrap" role="region" aria-label="Process">
+        <!-- LEFT COLUMN -->
+        <div class="steps-left" role="tablist" aria-orientation="vertical">
+            <button class="step-item is-active" role="tab" aria-selected="true" aria-controls="step-panel"
+                data-title="Choose your house model & style"
+                data-body="Start by exploring our curated range of models and architectural styles. We help you match aesthetics to lifestyle, plot conditions, and long-term goals. Layout, facade materials and interior finishes can all be tailored, so the final result feels intentional and personal rather than generic."
+            >
+                <span class="step-number">1.</span>
+                <span class="step-heading">Choose your house model & style</span>
+                <span class="step-teaser">Browse and select a design that suits your taste.</span>
+            </button>
+
+            <button class="step-item" role="tab" aria-selected="false" aria-controls="step-panel"
+                data-title="We enter into a contract"
+                data-body="We formalize scope, deliverables, timelines and responsibilities in a standardized contract. It protects you and sets clear expectations for production, delivery, installation and warranties—eliminating grey zones later in the project."
+            >
+                <span class="step-number">2.</span>
+                <span class="step-heading">We enter into a contract</span>
+                <span class="step-teaser">We have a standard contract for the delivery and building of your home.</span>
+            </button>
+
+            <button class="step-item" role="tab" aria-selected="false" aria-controls="step-panel"
+                data-title="Receive a fixed price"
+                data-body="Before anything moves to production, you receive a fixed, transparent price for everything included in the house delivery. No hidden line items, no scope creep masked as 'extras'. You know the investment up front."
+            >
+                <span class="step-number">3.</span>
+                <span class="step-heading">Receive a fixed price</span>
+                <span class="step-teaser">You get a fixed and transparent price for the house itself.</span>
+            </button>
+
+            <button class="step-item" role="tab" aria-selected="false" aria-controls="step-panel"
+                data-title="Site evaluation & preparations"
+                data-body="We evaluate access roads, crane logistics, soil conditions and utility connections. From there we define required groundwork and foundation preparations so delivery and installation are smooth instead of improvisational."
+            >
+                <span class="step-number">4.</span>
+                <span class="step-heading">Site evaluation & preparations</span>
+                <span class="step-teaser">We discuss whether site conditions allow delivery and installation, plus groundwork level.</span>
+            </button>
+
+            <button class="step-item" role="tab" aria-selected="false" aria-controls="step-panel"
+                data-title="Permits & paperwork"
+                data-body="You handle the formal applications, while we guide you on what's needed for the municipality: permits, notifications and compliance details. The goal is zero surprises and full alignment with local regulation."
+            >
+                <span class="step-number">5.</span>
+                <span class="step-heading">Permits & paperwork</span>
+                <span class="step-teaser">You need building permits, notifications and municipal approvals.</span>
+            </button>
+
+            <button class="step-item" role="tab" aria-selected="false" aria-controls="step-panel"
+                data-title="Payment plan in stages"
+                data-body="Cashflow stays sane. Payments are split into clearly defined milestones tied to manufacturing and delivery progress—so you pay for tangible progress, not promises."
+            >
+                <span class="step-number">6.</span>
+                <span class="step-heading">Payment plan in stages</span>
+                <span class="step-teaser">You pay in multiple stages as manufacturing and delivery progress.</span>
+            </button>
+
+            <button class="step-item" role="tab" aria-selected="false" aria-controls="step-panel"
+                data-title="Manufacturing & quality checks"
+                data-body="Production happens in a controlled environment with external quality checks at each phase. That means predictable timelines, repeatable precision and documentation to back it up."
+            >
+                <span class="step-number">7.</span>
+                <span class="step-heading">Manufacturing & quality checks</span>
+                <span class="step-teaser">The house is built with external quality controls at each phase.</span>
+            </button>
+
+            <button class="step-item" role="tab" aria-selected="false" aria-controls="step-panel"
+                data-title="Delivery & installation"
+                data-body="Elements are transported to your plot, lifted and positioned with precision. Structural assembly is followed by on-site interior completion so that everything aligns with the plan and quality specs."
+            >
+                <span class="step-number">8.</span>
+                <span class="step-heading">Delivery & installation</span>
+                <span class="step-teaser">Elements are transported, lifted into place, interior is built on site.</span>
+            </button>
+
+            <button class="step-item" role="tab" aria-selected="false" aria-controls="step-panel"
+                data-title="Final inspections & handover"
+                data-body="An independent inspector verifies the result. You receive guarantees and warranties per contract, plus a structured handover so you know exactly what's covered and how to reach support."
+            >
+                <span class="step-number">9.</span>
+                <span class="step-heading">Final inspections & handover</span>
+                <span class="step-teaser">Independent inspection. Warranties and formal handover.</span>
+            </button>
+
+            <button class="step-item" role="tab" aria-selected="false" aria-controls="step-panel"
+                data-title="Move in & aftercare"
+                data-body="When approvals are in place, you move in. Aftercare continues according to our warranty and responsibility commitments—so if anything needs attention, it gets handled."
+            >
+                <span class="step-number">10.</span>
+                <span class="step-heading">Move in & aftercare</span>
+                <span class="step-teaser">Move in when approved; we continue post-delivery support.</span>
+            </button>
+        </div>
+
+        <!-- RIGHT COLUMN (STICKY FOLLOW) -->
+        <div class="steps-right" role="tabpanel" id="step-panel" aria-live="polite" aria-labelledby="">
+            <div class="panel-inner">
+                <h2 class="panel-title">Choose your house model & style</h2>
+                <div class="panel-text">
+                    <p class="panel-body">Start by exploring our curated range of models and architectural styles. We help you match aesthetics to lifestyle, plot conditions, and long-term goals. Layout, facade materials and interior finishes can all be tailored, so the final result feels intentional and personal rather than generic.</p>
+                </div>
+                <a class="panel-cta" href="#" target="_top" rel="nofollow">book a consultation</a>
+            </div>
+        </div>
+    </div>
+    <!-- ============ END ============ -->
+
+    <script src="script.js"></script>
+</body>
+</html>
